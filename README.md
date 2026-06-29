@@ -1,4 +1,4 @@
-# TowPro Towing — Business Website
+# HTR Recovery — Business Website
 
 **🚛 24/7 Emergency Towing & Roadside Assistance**
 
@@ -9,7 +9,7 @@ A modern, responsive single-page website for a professional towing business. Bui
 ## 📁 Project Structure
 
 ```
-tow-pro-towing/
+htr-recovery/
 ├── index.html          # Main page (all sections)
 ├── css/
 │   └── style.css       # Complete stylesheet (responsive)
@@ -27,8 +27,8 @@ tow-pro-towing/
 
 1. **Clone the repo**  
    ```bash
-   git clone https://github.com/korbanator8-oss/tow-pro-towing.git
-   cd tow-pro-towing
+   git clone https://github.com/korbanator8-oss/htr-recovery.git
+   cd htr-recovery
    ```
 
 2. **Open in browser**  
@@ -58,9 +58,9 @@ tow-pro-towing/
 
 Before going live, update these:
 
-- [ ] **Phone number** — Replace `(555) 123-4567` everywhere (`index.html`)
-- [ ] **Email** — Replace `info@towprotowing.com`
-- [ ] **Address** — Replace `123 Tow Yard Lane, Metro City, ST 12345`
+- [ ] **Phone number** — Replace `(541) XXX-XXXX` everywhere (`index.html`)
+- [ ] **Email** — Replace `info@htrrecovery.com`
+- [ ] **Address** — Replace `2240 Miller Ave, Baker City, OR 97814`
 - [ ] **Service areas** — Update the cities/highways in the Service Area section
 - [ ] **Map** — Replace the map placeholder with an embedded Google Map
 - [ ] **Social links** — Update Facebook, Instagram, Google, Yelp URLs
@@ -111,7 +111,7 @@ Point the fetch in `js/main.js` to your backend API.
 
 ## 📄 License
 
-Proprietary — All rights reserved. Built for TowPro Towing client.
+Proprietary — All rights reserved. Built for HTR Recovery client.
 
 ---
 
